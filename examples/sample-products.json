@@ -1,0 +1,457 @@
+{
+  "products": [
+    {
+      "sku": "ACC-201",
+      "title": "Braided USB-C Cable",
+      "category": "Accessories",
+      "brand": "Northline",
+      "price": 12.9,
+      "stock": 128,
+      "dimensions": {
+        "width": 8
+      },
+      "tags": [
+        "accessories",
+        "office"
+      ]
+    },
+    {
+      "sku": "ACC-202",
+      "title": "Compact Wall Charger",
+      "category": "Accessories",
+      "brand": "Paperfield",
+      "price": 29,
+      "stock": 48,
+      "dimensions": {
+        "width": 10.5
+      },
+      "tags": [
+        "accessories",
+        "office"
+      ]
+    },
+    {
+      "sku": "ACC-203",
+      "title": "Magnetic Cable Clips",
+      "category": "Accessories",
+      "brand": "Formwell",
+      "price": 6.5,
+      "stock": 96,
+      "dimensions": {
+        "width": 13.1
+      },
+      "tags": [
+        "accessories",
+        "office"
+      ]
+    },
+    {
+      "sku": "ACC-204",
+      "title": "USB-C Travel Hub",
+      "category": "Accessories",
+      "brand": "Northline",
+      "price": 54,
+      "stock": 31,
+      "dimensions": {
+        "width": 15.6
+      },
+      "tags": [
+        "accessories",
+        "office"
+      ]
+    },
+    {
+      "sku": "ACC-205",
+      "title": "Wireless Charging Pad",
+      "category": "Accessories",
+      "brand": "Paperfield",
+      "price": 32,
+      "stock": 57,
+      "dimensions": {
+        "width": 18.1
+      },
+      "tags": [
+        "accessories",
+        "office"
+      ]
+    },
+    {
+      "sku": "DSK-201",
+      "title": "Aluminum Pen Tray",
+      "category": "Desk essentials",
+      "brand": "Paperfield",
+      "price": 14,
+      "stock": 42,
+      "dimensions": {
+        "width": 11.2
+      },
+      "tags": [
+        "desk-essentials",
+        "office"
+      ]
+    },
+    {
+      "sku": "DSK-202",
+      "title": "Cork Desk Mat",
+      "category": "Desk essentials",
+      "brand": "Formwell",
+      "price": 26.5,
+      "stock": 26,
+      "dimensions": {
+        "width": 13.7
+      },
+      "tags": [
+        "desk-essentials",
+        "office"
+      ]
+    },
+    {
+      "sku": "DSK-203",
+      "title": "Daily Task Pad",
+      "category": "Desk essentials",
+      "brand": "Northline",
+      "price": 9,
+      "stock": 86,
+      "dimensions": {
+        "width": 16.3
+      },
+      "tags": [
+        "desk-essentials",
+        "office"
+      ]
+    },
+    {
+      "sku": "DSK-204",
+      "title": "Felt Cable Organizer",
+      "category": "Desk essentials",
+      "brand": "Paperfield",
+      "price": 16,
+      "stock": 38,
+      "dimensions": {
+        "width": 18.8
+      },
+      "tags": [
+        "desk-essentials",
+        "office"
+      ]
+    },
+    {
+      "sku": "DSK-205",
+      "title": "Mesh Pencil Cup",
+      "category": "Desk essentials",
+      "brand": "Formwell",
+      "price": 11.5,
+      "stock": 62,
+      "dimensions": {
+        "width": 21.3
+      },
+      "tags": [
+        "desk-essentials",
+        "office"
+      ]
+    },
+    {
+      "sku": "LGT-201",
+      "title": "Adjustable Desk Lamp",
+      "category": "Lighting",
+      "brand": "Formwell",
+      "price": 59,
+      "stock": 18,
+      "dimensions": {
+        "width": 14.4
+      },
+      "tags": [
+        "lighting",
+        "office"
+      ]
+    },
+    {
+      "sku": "LGT-202",
+      "title": "Clip-On Reading Light",
+      "category": "Lighting",
+      "brand": "Northline",
+      "price": 19,
+      "stock": 47,
+      "dimensions": {
+        "width": 16.9
+      },
+      "tags": [
+        "lighting",
+        "office"
+      ]
+    },
+    {
+      "sku": "LGT-203",
+      "title": "Dimmable Light Bar",
+      "category": "Lighting",
+      "brand": "Paperfield",
+      "price": 72,
+      "stock": 0,
+      "dimensions": {
+        "width": 19.5
+      },
+      "tags": [
+        "lighting",
+        "office"
+      ]
+    },
+    {
+      "sku": "LGT-204",
+      "title": "Mini Task Light",
+      "category": "Lighting",
+      "brand": "Formwell",
+      "price": 34,
+      "stock": 36,
+      "dimensions": {
+        "width": 22
+      },
+      "tags": [
+        "lighting",
+        "office"
+      ]
+    },
+    {
+      "sku": "LGT-205",
+      "title": "Warm LED Bulb",
+      "category": "Lighting",
+      "brand": "Northline",
+      "price": 8.5,
+      "stock": 91,
+      "dimensions": {
+        "width": 24.5
+      },
+      "tags": [
+        "lighting",
+        "office"
+      ]
+    },
+    {
+      "sku": "STD-201",
+      "title": "Aluminum Laptop Riser",
+      "category": "Monitor stands",
+      "brand": "Northline",
+      "price": 49,
+      "stock": 22,
+      "dimensions": {
+        "width": 17.6
+      },
+      "tags": [
+        "monitor-stands",
+        "office"
+      ]
+    },
+    {
+      "sku": "STD-202",
+      "title": "Bamboo Monitor Stand",
+      "category": "Monitor stands",
+      "brand": "Paperfield",
+      "price": 38,
+      "stock": 55,
+      "dimensions": {
+        "width": 20.1
+      },
+      "tags": [
+        "monitor-stands",
+        "office"
+      ]
+    },
+    {
+      "sku": "STD-203",
+      "title": "Dual Display Riser",
+      "category": "Monitor stands",
+      "brand": "Formwell",
+      "price": 79,
+      "stock": 14,
+      "dimensions": {
+        "width": 22.7
+      },
+      "tags": [
+        "monitor-stands",
+        "office"
+      ]
+    },
+    {
+      "sku": "STD-204",
+      "title": "Foldable Laptop Stand",
+      "category": "Monitor stands",
+      "brand": "Northline",
+      "price": 34.5,
+      "stock": 63,
+      "dimensions": {
+        "width": 25.2
+      },
+      "tags": [
+        "monitor-stands",
+        "office"
+      ]
+    },
+    {
+      "sku": "STD-205",
+      "title": "Steel Desktop Riser",
+      "category": "Monitor stands",
+      "brand": "Paperfield",
+      "price": 42,
+      "stock": 0,
+      "dimensions": {
+        "width": 27.7
+      },
+      "tags": [
+        "monitor-stands",
+        "office"
+      ]
+    },
+    {
+      "sku": "STG-201",
+      "title": "Canvas Storage Bin",
+      "category": "Storage",
+      "brand": "Paperfield",
+      "price": 18,
+      "stock": 92,
+      "dimensions": {
+        "width": 20.8
+      },
+      "tags": [
+        "storage",
+        "office"
+      ]
+    },
+    {
+      "sku": "STG-202",
+      "title": "Desktop Drawer Set",
+      "category": "Storage",
+      "brand": "Formwell",
+      "price": 42,
+      "stock": 16,
+      "dimensions": {
+        "width": 23.3
+      },
+      "tags": [
+        "storage",
+        "office"
+      ]
+    },
+    {
+      "sku": "STG-203",
+      "title": "Felt Organizer Tray",
+      "category": "Storage",
+      "brand": "Northline",
+      "price": 16.5,
+      "stock": 32,
+      "dimensions": {
+        "width": 25.9
+      },
+      "tags": [
+        "storage",
+        "office"
+      ]
+    },
+    {
+      "sku": "STG-204",
+      "title": "Stackable File Box",
+      "category": "Storage",
+      "brand": "Paperfield",
+      "price": 25,
+      "stock": 44,
+      "dimensions": {
+        "width": 28.4
+      },
+      "tags": [
+        "storage",
+        "office"
+      ]
+    },
+    {
+      "sku": "STG-205",
+      "title": "Wire Document Rack",
+      "category": "Storage",
+      "brand": "Formwell",
+      "price": 19.9,
+      "stock": 27,
+      "dimensions": {
+        "width": 30.9
+      },
+      "tags": [
+        "storage",
+        "office"
+      ]
+    },
+    {
+      "sku": "TLS-201",
+      "title": "Compact Keyboard",
+      "category": "Workspace tools",
+      "brand": "Formwell",
+      "price": 64,
+      "stock": 35,
+      "dimensions": {
+        "width": 24
+      },
+      "tags": [
+        "workspace-tools",
+        "office"
+      ]
+    },
+    {
+      "sku": "TLS-202",
+      "title": "Desk Timer",
+      "category": "Workspace tools",
+      "brand": "Northline",
+      "price": 17.5,
+      "stock": 48,
+      "dimensions": {
+        "width": 26.5
+      },
+      "tags": [
+        "workspace-tools",
+        "office"
+      ]
+    },
+    {
+      "sku": "TLS-203",
+      "title": "Ergonomic Mouse",
+      "category": "Workspace tools",
+      "brand": "Paperfield",
+      "price": 45,
+      "stock": 21,
+      "dimensions": {
+        "width": 29.1
+      },
+      "tags": [
+        "workspace-tools",
+        "office"
+      ]
+    },
+    {
+      "sku": "TLS-204",
+      "title": "Precision Cleaning Brush",
+      "category": "Workspace tools",
+      "brand": "Formwell",
+      "price": 8,
+      "stock": 79,
+      "dimensions": {
+        "width": 31.6
+      },
+      "tags": [
+        "workspace-tools",
+        "office"
+      ]
+    },
+    {
+      "sku": "TLS-205",
+      "title": "Screen Cleaning Kit",
+      "category": "Workspace tools",
+      "brand": "Northline",
+      "price": 13,
+      "stock": 51,
+      "dimensions": {
+        "width": 34.1
+      },
+      "tags": [
+        "workspace-tools",
+        "office"
+      ]
+    }
+  ],
+  "total": 30,
+  "skip": 0,
+  "limit": 30
+}

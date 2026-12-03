@@ -1,0 +1,56 @@
+{
+  "endpoint": "https://dummyjson.com/products",
+  "params": {
+    "sortBy": "id",
+    "order": "asc",
+    "select": "sku,title,category,brand,price,stock,dimensions"
+  },
+  "records_path": "products",
+  "pagination": {
+    "limit_param": "limit",
+    "offset_param": "skip",
+    "page_size": 50,
+    "total_path": "total",
+    "max_pages": 20
+  },
+  "title": "Product catalog report",
+  "group_by": "category",
+  "sum_field": "stock",
+  "sum_label": "Units in stock",
+  "timeout_seconds": 10,
+  "retries": 3,
+  "fields": [
+    {
+      "path": "sku",
+      "header": "SKU",
+      "format": "text"
+    },
+    {
+      "path": "title",
+      "header": "Product"
+    },
+    {
+      "path": "category",
+      "header": "Category"
+    },
+    {
+      "path": "brand",
+      "header": "Brand"
+    },
+    {
+      "path": "price",
+      "header": "Price (USD)",
+      "format": "usd"
+    },
+    {
+      "path": "stock",
+      "header": "Units in stock",
+      "format": "integer"
+    },
+    {
+      "path": "dimensions.width",
+      "header": "Width",
+      "format": "decimal"
+    }
+  ]
+}
