@@ -6,6 +6,13 @@ A self-directed portfolio demonstration for teams that need a recurring Excel re
 
 ![Details worksheet screenshot from Microsoft Excel](previews/details.png)
 
+
+Try the offline sample from the repository root after [setting up the environment](#run-the-demo).
+
+```powershell
+.\.venv\Scripts\python.exe -m api_to_excel --offline examples/sample-products.json --output reports/catalog-offline.xlsx
+```
+
 ## Run the demo
 
 Requires Python 3.10 or later. The only third-party runtime dependency is XlsxWriter.
@@ -19,11 +26,8 @@ On macOS or Linux, use `python3` to create the environment and `.venv/bin/python
 
 ### Offline sample
 
-The bundled JSON contains 30 fictional products across six categories. After dependency installation, this run works without internet access.
+The bundled JSON contains 30 fictional products across six categories. After dependency installation, this run works without internet access. Run the offline command shown above.
 
-```powershell
-.\.venv\Scripts\python.exe -m api_to_excel --offline examples/sample-products.json --output reports/catalog-offline.xlsx
-```
 
 Open the generated file or the [included example workbook](examples/sample-catalog.xlsx). **Summary** shows export counts and category stock totals. **Details** has native filters, frozen headers and SKU column, numeric prices and stock, and width extracted from a nested JSON object.
 
