@@ -2,9 +2,9 @@
 
 A self-directed portfolio demonstration for teams that need a recurring Excel report from an API. The included example turns a product catalog into a stock summary by category and a filterable product sheet. Running the same configuration again replaces the manual work of fetching pages, extracting fields, and formatting the workbook.
 
-![Summary worksheet rendered from the example workbook](previews/summary.png)
+![Summary worksheet screenshot from Microsoft Excel](previews/summary.png)
 
-![Details worksheet rendered from the example workbook](previews/details.png)
+![Details worksheet screenshot from Microsoft Excel](previews/details.png)
 
 ## Run the demo
 
@@ -72,7 +72,7 @@ Tests exercise request construction, pagination, timeouts, rate limits, malforme
 | `examples/sample-products.json` | Fictional offline input |
 | `examples/sample-catalog.xlsx` | Generated sample workbook |
 | `tests/test_pipeline.py` | Offline automated tests |
-| `previews/` | Two 1600 × 1200 portfolio images rendered from the workbook |
+| `previews/` | Two screenshots of the example workbook open in Microsoft Excel |
 | `PORTFOLIO.md` | Upwork copy and publishing instructions |
 
 ## Scope
